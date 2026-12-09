@@ -1,0 +1,10 @@
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\bin\Debug\Desktop.exe.config
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\bin\Debug\Desktop.exe
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\bin\Debug\Desktop.pdb
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\obj\Debug\Desktop.csproj.AssemblyReference.cache
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\obj\Debug\Desktop.Form1.resources
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\obj\Debug\Desktop.Properties.Resources.resources
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\obj\Debug\Desktop.csproj.GenerateResource.cache
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\obj\Debug\Desktop.csproj.CoreCompileInputs.cache
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\obj\Debug\Desktop.exe
+\\edu.local\public\studenthomes\24300455\Desktop\Desktop\Desktop\obj\Debug\Desktop.pdb
